@@ -1,0 +1,93 @@
+:root {
+  --bg: #f3e2e5;
+  --surface: #ffffff;
+  --text: #3c2623;
+  --muted: #8c7572;
+  --muted-2: #9a8582;
+  --border: #e6d6d7;
+  --accent: #c4777d;
+  --hero-from: #533e3b;
+  --hero-to: #250e0a;
+  --hero-pill: rgba(255, 255, 255, 0.1216);
+  --map-bg: #f1dde0;
+  --shadow-hero: 0 12px 28px rgba(37, 14, 10, 0.2);
+  --shadow-card: 0 8px 20px rgba(37, 14, 10, 0.0784);
+  --shadow-modal: 0 18px 36px rgba(37, 14, 10, 0.251);
+  --shadow-button: 0 3px 8px rgba(196, 119, 125, 0.251);
+  --radius-hero: 24px;
+  --radius-card: 18px;
+  --radius-modal: 20px;
+  --radius-sort: 14px;
+  --radius-button: 19px;
+
+  --font: var(--font-inter), Inter, "Segoe UI", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* The 390 x 844 artboard from FigCraft. On wider screens the whole artboard
+   scales proportionally so the desktop layout is identical to mobile. */
+.screen {
+  position: relative;
+  width: 390px;
+  min-height: 844px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+@media (min-width: 430px) {
+  body {
+    background: var(--bg);
+  }
+
+  .screen {
+    /* 1 design pixel = 100vw / 390. Capped at 1200px wide (zoom 3.0769). */
+    zoom: min(calc(100vw / 390px), 3.0769);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

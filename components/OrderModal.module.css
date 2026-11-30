@@ -1,0 +1,242 @@
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 100;
+  background: rgba(0, 0, 0, 0.6196);
+}
+
+.modal {
+  position: absolute;
+  left: 35px;
+  top: 171px;
+  width: 320px;
+  height: 502px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  border-radius: var(--radius-modal);
+  background: var(--surface);
+  box-shadow: var(--shadow-modal);
+}
+
+.handle {
+  position: absolute;
+  left: 140px;
+  top: 8px;
+  width: 40px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--border);
+}
+
+.close {
+  position: absolute;
+  left: 282px;
+  top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 12px;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.title {
+  position: absolute;
+  left: 14px;
+  top: 30px;
+  width: 260px;
+  margin: 0;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 18px;
+}
+
+.subtitle {
+  position: absolute;
+  left: 14px;
+  top: 50px;
+  width: 260px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 400;
+  line-height: 11px;
+}
+
+.summaryPhoto {
+  position: absolute;
+  left: 14px;
+  top: 68px;
+  width: 52px;
+  height: 56px;
+  border-radius: 8px;
+  background: var(--bg);
+  object-fit: cover;
+}
+
+.summaryName,
+.summaryPrice,
+.summaryNote {
+  position: absolute;
+  left: 76px;
+  width: 190px;
+}
+
+.summaryName {
+  top: 76px;
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 15px;
+}
+
+.summaryPrice {
+  top: 95px;
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 12px;
+}
+
+.summaryNote {
+  top: 112px;
+  color: var(--muted-2);
+  font-size: 8px;
+  font-weight: 400;
+  line-height: 10px;
+}
+
+.label {
+  position: absolute;
+  left: 14px;
+  top: 132px;
+  width: 240px;
+  color: var(--text);
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 11px;
+}
+
+.input {
+  position: absolute;
+  left: 14px;
+  width: 292px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 10px;
+  font-weight: 400;
+  outline: none;
+}
+
+.input:focus {
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.input::placeholder {
+  color: var(--muted-2);
+}
+
+.inputShort {
+  top: 147px;
+  height: 28px;
+}
+
+.inputArea {
+  height: 38px;
+  padding-top: 10px;
+  resize: none;
+}
+
+.dateRow {
+  position: absolute;
+  left: 14px;
+  top: 252px;
+  width: 292px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.miniLabel {
+  position: absolute;
+  top: 3px;
+  width: 120px;
+  color: var(--text);
+  font-size: 8px;
+  font-weight: 600;
+  line-height: 10px;
+}
+
+.miniInput {
+  position: absolute;
+  top: 16px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  width: 132px;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 7px;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.miniField {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font-size: 9px;
+  outline: none;
+}
+
+.miniField::placeholder {
+  color: var(--muted);
+}
+
+.timeField {
+  text-align: center;
+}
+
+.submit {
+  position: absolute;
+  left: 14px;
+  top: 438px;
+  width: 292px;
+  height: 36px;
+  border-radius: var(--radius-button);
+  background: var(--accent);
+  color: var(--surface);
+  box-shadow: 0 4px 10px rgba(196, 119, 125, 0.251);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 13px;
+}
+
+.footnote {
+  position: absolute;
+  left: 14px;
+  top: 480px;
+  width: 260px;
+  margin: 0;
+  color: var(--muted-2);
+  font-size: 8px;
+  font-weight: 400;
+  line-height: 10px;
+}
+
+/* On the scaled desktop artboard the modal is taller than the viewport, so it
+   scrolls internally instead of being cut off. 390px is the artboard width. */
+@media (min-width: 430px) {
+  .modal {
+    height: min(502px, calc(100vh * 390px / min(100vw, 1200px)));
+  }
+}

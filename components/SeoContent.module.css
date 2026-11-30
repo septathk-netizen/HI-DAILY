@@ -1,0 +1,82 @@
+.section {
+  position: relative;
+  /* Katalog absolut berakhir di y ≈ 814. Beri ruang sebelum konten SEO. */
+  padding: 830px 20px 40px;
+}
+
+.heading {
+  margin: 0 0 8px;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 20px;
+}
+
+.lead {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 16px;
+}
+
+.faq {
+  display: grid;
+  gap: 6px;
+}
+
+.item {
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+}
+
+.question {
+  padding: 10px 12px;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 14px;
+  list-style: none;
+}
+
+.question::-webkit-details-marker {
+  display: none;
+}
+
+.question::after {
+  content: "+";
+  float: right;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.item[open] .question::after {
+  content: "−";
+}
+
+.answer {
+  margin: 0;
+  padding: 0 12px 10px;
+  color: var(--muted);
+  font-size: 9px;
+  line-height: 15px;
+}
+
+.footer {
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 9px;
+  font-style: normal;
+  line-height: 16px;
+}
+
+.footer strong {
+  color: var(--text);
+}
+
+.footer a {
+  color: var(--accent);
+  text-decoration: none;
+}

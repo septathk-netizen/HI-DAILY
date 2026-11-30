@@ -1,0 +1,79 @@
+.button {
+  position: absolute;
+  left: 142px;
+  top: 396px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 112px;
+  height: 26px;
+  padding: 0 10px;
+  border-radius: 13px;
+  background: var(--text);
+  color: var(--surface);
+  box-shadow: 0 3px 8px rgba(37, 14, 10, 0.149);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 12px;
+}
+
+.menu {
+  position: absolute;
+  left: 20px;
+  top: 430px;
+  z-index: 20;
+  display: flex;
+  gap: 4px;
+  width: 350px;
+  height: 42px;
+  padding: 8px 6px;
+  border-radius: var(--radius-sort);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-modal);
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 26px;
+  padding: 0 7px;
+  border-radius: 13px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 8px;
+  font-weight: 600;
+  line-height: 10px;
+  white-space: nowrap;
+}
+
+.optionIcon {
+  display: flex;
+  flex: 0 0 12px;
+  color: var(--accent);
+}
+
+.optionIcon svg {
+  display: block;
+}
+
+.option:nth-child(1) {
+  width: 100px;
+}
+.option:nth-child(2) {
+  width: 81px;
+}
+.option:nth-child(3) {
+  width: 80px;
+}
+.option:nth-child(4) {
+  width: 61px;
+}
+
+.selected {
+  background: var(--text);
+  color: var(--surface);
+}

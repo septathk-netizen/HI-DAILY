@@ -1,0 +1,42 @@
+.chips {
+  position: absolute;
+  left: 20px;
+  top: 346px;
+  display: flex;
+  gap: 6px;
+  width: 350px;
+  height: 34px;
+}
+
+.chip {
+  height: 34px;
+  padding: 0 6px;
+  border-radius: 17px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 8px;
+  font-weight: 600;
+  line-height: 10px;
+  white-space: nowrap;
+}
+
+.chip:nth-child(1) {
+  width: 39px;
+}
+.chip:nth-child(2) {
+  width: 65px;
+}
+.chip:nth-child(3) {
+  width: 57px;
+}
+.chip:nth-child(4) {
+  width: 87px;
+}
+.chip:nth-child(5) {
+  width: 74px;
+}
+
+.active {
+  background: var(--text);
+  color: var(--surface);
+}

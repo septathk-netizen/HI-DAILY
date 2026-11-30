@@ -1,0 +1,21 @@
+.grid {
+  position: absolute;
+  left: 20px;
+  top: 438px;
+  display: grid;
+  grid-template-columns: repeat(2, 170px);
+  column-gap: 10px;
+  row-gap: 16px;
+  width: 350px;
+}
+
+.empty {
+  position: absolute;
+  left: 20px;
+  top: 448px;
+  width: 350px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 10px;
+  text-align: center;
+}

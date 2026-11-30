@@ -1,0 +1,125 @@
+.root {
+  position: absolute;
+  left: 10px;
+  top: 16px;
+  z-index: 30;
+  width: 132px;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  width: 132px;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 7px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 9px;
+  text-align: left;
+}
+
+.field > span {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.placeholder {
+  color: var(--muted);
+}
+
+.value {
+  color: var(--text);
+}
+
+.popup {
+  position: absolute;
+  left: 0;
+  top: 28px;
+  z-index: 40;
+  width: 224px;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: var(--shadow-modal);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 22px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 12px;
+  line-height: 1;
+}
+
+.monthLabel {
+  color: var(--text);
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.weekdays,
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.weekdays {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 7px;
+  text-align: center;
+}
+
+.days {
+  gap: 2px;
+  margin-top: 3px;
+}
+
+.empty,
+.day {
+  height: 20px;
+}
+
+.day {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  color: var(--text);
+  font-size: 8px;
+}
+
+.day:hover {
+  background: var(--bg);
+}
+
+.today {
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.selected {
+  background: var(--text);
+  color: var(--surface);
+}
+
+.selected:hover {
+  background: var(--text);
+}
