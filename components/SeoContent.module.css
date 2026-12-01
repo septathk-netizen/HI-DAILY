@@ -2,6 +2,14 @@
   position: relative;
   /* Katalog absolut berakhir di y ≈ 814. Beri ruang sebelum konten SEO. */
   padding: 830px 20px 40px;
+  /* Padding atas section ini menutupi katalog yang diposisikan absolut.
+     Biarkan klik menembus area kosong agar tombol "Pesan WA" tetap bisa
+     ditekan; konten SEO sendiri tetap interaktif. */
+  pointer-events: none;
+}
+
+.section > * {
+  pointer-events: auto;
 }
 
 .heading {
