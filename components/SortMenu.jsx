@@ -1,6 +1,6 @@
 "use client";
 
-import { SORT_OPTIONS } from "@/data/products";
+import { SORT_OPTIONS } from "@/data/produk";
 import { SortIcon, SortOptionIcon } from "./Icons";
 import styles from "./SortMenu.module.css";
 

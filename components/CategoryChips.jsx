@@ -1,6 +1,6 @@
 "use client";
 
-import { CATEGORIES } from "@/data/products";
+import { CATEGORIES } from "@/data/produk";
 import styles from "./CategoryChips.module.css";
 
 export default function CategoryChips({ active, onChange }) {

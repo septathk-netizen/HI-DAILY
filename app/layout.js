@@ -23,6 +23,11 @@ const ogImage = {
   alt: "Papan wedding akrilik sewa Hi Daily di Metro, Lampung",
 };
 
+export const viewport = {
+  colorScheme: "light",
+  themeColor: "#f3e2e5",
+};
+
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {

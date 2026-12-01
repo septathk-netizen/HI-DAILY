@@ -1,4 +1,8 @@
 :root {
+  /* Website ini memang light-only. Tanpa ini, browser HP dengan dark mode
+     boleh mengubah warna halaman lewat auto-dark / force dark. */
+  color-scheme: light;
+
   --bg: #f3e2e5;
   --surface: #ffffff;
   --text: #3c2623;

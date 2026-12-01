@@ -1,20 +1,21 @@
+.section {
+  /* Baris chip sekarang 40px (dulu 34px), jadi padding dikurangi 6px agar
+     tombol urutkan dan grid tetap di posisi semula. */
+  padding-top: 340px;
+}
+
 .grid {
-  position: absolute;
-  left: 20px;
-  top: 438px;
   display: grid;
   grid-template-columns: repeat(2, 170px);
   column-gap: 10px;
   row-gap: 16px;
   width: 350px;
+  margin: 16px 20px 0;
 }
 
 .empty {
-  position: absolute;
-  left: 20px;
-  top: 448px;
   width: 350px;
-  margin: 0;
+  margin: 16px 20px 0;
   color: var(--muted);
   font-size: 10px;
   text-align: center;

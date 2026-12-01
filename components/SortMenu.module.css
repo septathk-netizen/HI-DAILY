@@ -1,7 +1,5 @@
 .button {
-  position: absolute;
-  left: 142px;
-  top: 396px;
+  position: relative;
   z-index: 10;
   display: flex;
   align-items: center;
@@ -9,6 +7,7 @@
   gap: 5px;
   width: 112px;
   height: 26px;
+  margin: 16px auto 0;
   padding: 0 10px;
   border-radius: 13px;
   background: var(--text);
@@ -20,14 +19,13 @@
 }
 
 .menu {
-  position: absolute;
-  left: 20px;
-  top: 430px;
+  position: relative;
   z-index: 20;
   display: flex;
   gap: 4px;
   width: 350px;
   height: 42px;
+  margin: 8px 20px 0;
   padding: 8px 6px;
   border-radius: var(--radius-sort);
   background: var(--surface);

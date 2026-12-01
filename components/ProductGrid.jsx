@@ -5,7 +5,7 @@ import CategoryChips from "./CategoryChips";
 import SortMenu from "./SortMenu";
 import ProductCard from "./ProductCard";
 import OrderModal from "./OrderModal";
-import { PRODUCTS } from "@/data/products";
+import { PRODUCTS } from "@/data/produk";
 import styles from "./ProductGrid.module.css";
 
 export default function ProductGrid() {
