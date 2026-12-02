@@ -41,7 +41,7 @@ const PAPAN_AKRILIK = [
     priceLabel: "Rp 60rb",
     category: "Papan Akrilik",
     likes: 18,
-    image: "/images/products/biru-boy.jpeg",
+    image: "/images/products/blue-wave-60k.jpeg",
     createdAt: "2026-11-10",
   },
   {
@@ -51,7 +51,7 @@ const PAPAN_AKRILIK = [
     priceLabel: "Rp 75rb",
     category: "Papan Akrilik",
     likes: 18,
-    image: "/images/products/minimalis-75.jpeg",
+    image: "/images/products/minimalis-75k.jpeg",
     createdAt: "2026-11-10",
   },
   {
@@ -358,7 +358,7 @@ const FLOWER_BOX = [
     priceLabel: "Rp 135rb",
     category: "Flow Box",
     likes: 31,
-    image: "/images/Flower-box/Crystal-bloom-135k.jpeg",
+    image: "/images/flower-box/Crystal-bloom-135k.jpeg",
     createdAt: "2026-11-20",
   },
   {
@@ -368,7 +368,7 @@ const FLOWER_BOX = [
     priceLabel: "Rp 40rb",
     category: "Flow Box",
     likes: 31,
-    image: "/images/Flower-box/Flowbox-Kecil-40k.jpeg",
+    image: "/images/flower-box/Flowbox-Kecil-40k.jpeg",
     createdAt: "2026-11-20",
   },
   {
@@ -378,7 +378,7 @@ const FLOWER_BOX = [
     priceLabel: "Rp 110rb",
     category: "Flow Box",
     likes: 31,
-    image: "/images/Flower-box/flowerbox-110k.jpeg",
+    image: "/images/flower-box/flowerbox-110k.jpeg",
     createdAt: "2026-11-20",
   },
   {
@@ -388,7 +388,7 @@ const FLOWER_BOX = [
     priceLabel: "Rp 100rb",
     category: "Flow Box",
     likes: 31,
-    image: "/images/Flower-box/Flowerbox-Besar-100k.jpeg",
+    image: "/images/flower-box/Flowerbox-Besar-100k.jpeg",
     createdAt: "2026-11-20",
   },
   {
@@ -398,7 +398,7 @@ const FLOWER_BOX = [
     priceLabel: "Rp 80rb",
     category: "Flow Box",
     likes: 31,
-    image: "/images/Flower-box/Flowerbox-Sedang-80k.jpeg",
+    image: "/images/flower-box/Flowerbox-Sedang-80k.jpeg",
     createdAt: "2026-11-20",
   },
   {
@@ -408,7 +408,7 @@ const FLOWER_BOX = [
     priceLabel: "Rp 20rb",
     category: "Flow Box",
     likes: 31,
-    image: "/images/Flower-box/Kipas-Hias-20.jpeg",
+    image: "/images/flower-box/Kipas-Hias-20.jpeg",
     createdAt: "2026-11-20",
   },
   {
@@ -418,7 +418,7 @@ const FLOWER_BOX = [
     priceLabel: "Rp 65rb",
     category: "Flow Box",
     likes: 31,
-    image: "/images/Flower-box/Mini-Convex-65k.jpeg",
+    image: "/images/flower-box/Mini-Convex-65k.jpeg",
     createdAt: "2026-11-20",
   },
   {
@@ -428,7 +428,7 @@ const FLOWER_BOX = [
     priceLabel: "Rp 80rb",
     category: "Flow Box",
     likes: 31,
-    image: "/images/Flower-box/Papan_Bunga-Mini-80k.jpeg",
+    image: "/images/flower-box/Papan_Bunga-Mini-80k.jpeg",
     createdAt: "2026-11-20",
   },
   {
@@ -438,7 +438,7 @@ const FLOWER_BOX = [
     priceLabel: "Rp 120rb",
     category: "Flow Box",
     likes: 31,
-    image: "/images/Flower-box/Vas-floral-120k.jpeg",
+    image: "/images/flower-box/Vas-floral-120k.jpeg",
     createdAt: "2026-11-20",
   },
   {
@@ -448,7 +448,7 @@ const FLOWER_BOX = [
     priceLabel: "Rp 20rb",
     category: "Flow Box",
     likes: 31,
-    image: "/images/Flower-box/Flora-matcha-Berry-20k.jpeg",
+    image: "/images/flower-box/Flora-matcha-Berry-20k.jpeg",
     createdAt: "2026-11-20",
   },
   {
@@ -458,7 +458,7 @@ const FLOWER_BOX = [
     priceLabel: "Rp 25rb",
     category: "Flow Box",
     likes: 31,
-    image: "/images/Flower-box/Floral-umberlla-Tumbelina-25k.jpeg",
+    image: "/images/flower-box/Floral-umberlla-Tumbelina-25k.jpeg",
     createdAt: "2026-11-20",
   },
   // Tambah produk Flower Box di sini:
