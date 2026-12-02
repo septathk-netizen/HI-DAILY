@@ -478,16 +478,6 @@ const FLOWER_BOX = [
 // BUKET BUNGA BALON
 // ------------------------------------------------------------
 const BUKET_BUNGA_BALON = [
-    {
-    id: "TES",
-    name: "TES",
-    price: 60000,
-    priceLabel: "Rp 600rb",
-    category: "Buket Bunga Balon",
-    likes: 12,
-    image: "/images/products/bucket.jpeg",
-    createdAt: "2026-10-28",
-  },
 
   // Tambah produk Buket Bunga Balon di sini:
   // {
