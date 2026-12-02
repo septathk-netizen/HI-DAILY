@@ -20,7 +20,7 @@ const FAQS = [
   {
     question: "Produk apa saja yang bisa disewa?",
     answer:
-      "Kami menyediakan papan akrilik, flower box, buket bunga balon, dan lollipop bucket untuk wedding, ulang tahun, dan acara lainnya.",
+      "Kami menyediakan papan akrilik, flower box, dan snack pouch untuk wedding, ulang tahun, dan acara lainnya.",
   },
   {
     question: "Bagaimana cara memesan di Hi Daily?",
