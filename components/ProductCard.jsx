@@ -1,10 +1,10 @@
 "use client";
 
 import Image from "next/image";
-import { ChatIcon, HeartIcon } from "./Icons";
+import { ChatIcon } from "./Icons";
 import styles from "./ProductCard.module.css";
 
-export default function ProductCard({ product, liked, onToggleLike, onOrder }) {
+export default function ProductCard({ product, onOrder }) {
   return (
     <article className={styles.card}>
       <div className={styles.visual}>
@@ -28,7 +28,14 @@ export default function ProductCard({ product, liked, onToggleLike, onOrder }) {
         />
       </div>
 
-      <h2 className={styles.title}>{product.name}</h2>
+      <div className={styles.infoRow}>
+        <h2 className={styles.title}>{product.name}</h2>
+
+        <div className={styles.priceRow}>
+          <span className={styles.price}>{product.priceLabel}</span>
+          <span className={styles.perDay}>/hari</span>
+        </div>
+      </div>
 
       <button
         type="button"
@@ -38,21 +45,6 @@ export default function ProductCard({ product, liked, onToggleLike, onOrder }) {
       >
         <ChatIcon />
         <span>Pesan WA</span>
-      </button>
-
-      <div className={styles.priceRow}>
-        <span className={styles.price}>{product.priceLabel}</span>
-        <span className={styles.perDay}>/hari</span>
-      </div>
-
-      <button
-        type="button"
-        className={styles.likeButton}
-        aria-label={`Suka ${product.name}`}
-        aria-pressed={liked}
-        onClick={() => onToggleLike(product.id)}
-      >
-        <HeartIcon filled={liked} size={11} />
       </button>
     </article>
   );

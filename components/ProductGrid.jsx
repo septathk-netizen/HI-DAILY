@@ -12,7 +12,6 @@ export default function ProductGrid() {
   const [activeCategory, setActiveCategory] = useState("Semua");
   const [sort, setSort] = useState("default");
   const [sortOpen, setSortOpen] = useState(false);
-  const [liked, setLiked] = useState({});
   const [orderProduct, setOrderProduct] = useState(null);
 
   const products = useMemo(() => {
@@ -22,7 +21,6 @@ export default function ProductGrid() {
         : PRODUCTS.filter((item) => item.category === activeCategory);
 
     const sorted = [...filtered];
-    if (sort === "likes") sorted.sort((a, b) => b.likes - a.likes);
     if (sort === "cheap") sorted.sort((a, b) => a.price - b.price);
     if (sort === "expensive") sorted.sort((a, b) => b.price - a.price);
     if (sort === "newest")
@@ -30,10 +28,6 @@ export default function ProductGrid() {
     // "default" keeps the exact order from the FigCraft artboard.
     return sorted;
   }, [activeCategory, sort]);
-
-  const toggleLike = (id) => {
-    setLiked((current) => ({ ...current, [id]: !current[id] }));
-  };
 
   return (
     <section className={styles.section} aria-label="Katalog produk sewa">
@@ -54,8 +48,6 @@ export default function ProductGrid() {
           <ProductCard
             key={product.id}
             product={product}
-            liked={Boolean(liked[product.id])}
-            onToggleLike={toggleLike}
             onOrder={setOrderProduct}
           />
         ))}

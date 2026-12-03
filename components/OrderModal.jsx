@@ -86,7 +86,7 @@ export default function OrderModal({ product, onClose }) {
         </button>
 
         <h2 id="order-title" className={styles.title}>
-          Pesan Papan Akrilik
+          Pesan {product.category}
         </h2>
         <p className={styles.subtitle}>Isi detail pemesanan di bawah ini</p>
 
