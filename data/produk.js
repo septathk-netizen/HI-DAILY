@@ -51,8 +51,8 @@ const PAPAN_AKRILIK = [
     createdAt: "2026-11-10",
   },
   {
-    id: "Sun Miror",
-    name: "Sun Miror",
+    id: "Sun Mirror",
+    name: "Sun Mirror",
     price: 70000,
     priceLabel: "Rp 70rb",
     category: "Papan Akrilik",
@@ -240,15 +240,6 @@ const PAPAN_AKRILIK = [
     createdAt: "2026-11-10",
   },
   {
-    id: "  Sun Miror ",
-    name: "Sun Miror",
-    price: 70000,
-    priceLabel: "Rp 70rb",
-    category: "Papan Akrilik",
-    image: "/images/products/sun_miror-70.jpeg",
-    createdAt: "2026-11-10",
-  },
-  {
     id: "  yellow wave ",
     name: "yellow wave",
     price: 50000,
@@ -294,8 +285,8 @@ const PAPAN_AKRILIK = [
     createdAt: "2026-11-10",
   },
   {
-    id: "  Miror sign ",
-    name: "Miror sign",
+    id: "  Mirror sign ",
+    name: "Mirror sign",
     price: 70000,
     priceLabel: "Rp 70rb",
     category: "Papan Akrilik",
