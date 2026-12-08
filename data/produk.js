@@ -285,8 +285,8 @@ const PAPAN_AKRILIK = [
     createdAt: "2026-11-10",
   },
   {
-    id: "  Daun Miror ",
-    name: "Daun Miror",
+    id: "  Daun Mirror ",
+    name: "Daun Mirror",
     price: 65000,
     priceLabel: "Rp 65rb",
     category: "Papan Akrilik",
@@ -296,10 +296,19 @@ const PAPAN_AKRILIK = [
   {
     id: "  Miror sign ",
     name: "Miror sign",
-    price: 65000,
-    priceLabel: "Rp 65rb",
+    price: 70000,
+    priceLabel: "Rp 70rb",
     category: "Papan Akrilik",
     image: "/images/products/Miror-sign-70k.jpeg",
+    createdAt: "2026-11-10",
+  },
+  {
+    id: "  Daisy Arch ",
+    name: "Daisy Arch",
+    price: 50000,
+    priceLabel: "Rp 50rb",
+    category: "Papan Akrilik",
+    image: "/images/products/Daisy-Arch-50k.jpeg",
     createdAt: "2026-11-10",
   },
   // Tambah produk Papan Akrilik di sini:
