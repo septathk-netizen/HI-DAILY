@@ -90,7 +90,7 @@ const structuredData = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="id">
+    <html lang="id" className={inter.variable}>
       <head>
         <script
           type="application/ld+json"
@@ -99,7 +99,7 @@ export default function RootLayout({ children }) {
           }}
         />
       </head>
-      <body className={inter.variable}>{children}</body>
+      <body>{children}</body>
     </html>
   );
 }

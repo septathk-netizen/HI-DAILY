@@ -9,6 +9,10 @@
 ![CSS Modules](https://img.shields.io/badge/CSS_Modules-1572B6?style=flat&logo=css3&logoColor=white)
 ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat&logo=cloudflare&logoColor=white)
 
+<p align="center">
+  <img src="docs/screenshot-mobile.png" alt="Tampilan website Hi Daily di ponsel" width="320">
+</p>
+
 ---
 
 ## Latar Belakang
